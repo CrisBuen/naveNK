@@ -1,0 +1,16 @@
+{
+  "formato": 1,
+  "app": {
+    "version": "0.1.8",
+    "url": "nk-0.1.8.exe",
+    "tamano": 5594624,
+    "sha256": "1ef5f1889fe6519e152d47d4b5f0eb690de5970bd5ee113bc3a6fa8f04c1301b"
+  },
+  "lanzador": {
+    "version": "1.0.1",
+    "url": "NK-Lanzador.exe",
+    "tamano": 6473728,
+    "sha256": "ab317521841dfa93eb62ba79b291455fb9e98baa6c7c641d549c5103aa671a40"
+  },
+  "firma": "48FqF8FWeQAtIp3qwIdmq2rLLxIfn3F/A0eFoxZpgCrpjrnj2lGZIFS17gzygqct5CjTinAWE3usK6w3+Mg9Ag=="
+}
